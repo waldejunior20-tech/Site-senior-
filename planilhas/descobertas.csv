@@ -1,0 +1,14 @@
+id,data,area,descoberta,status,sites_evidencia,experimento,resultado
+D-001,2026-12-02,acessibilidade,"CTA com contraste >= 4.5:1 (texto 16px); cor de marca clara recebe texto escuro",APROVADA,"Nubank 6.36; RD 16.53; Conta Azul 6.13 x falhas VTEX 3.98, Cora 3.43",WCAG 1.4.3 (validação independente),aplicar sempre
+D-002,2026-12-02,acessibilidade,"Alvo de toque >= 44x44 no CTA e menu mobile",APROVADA,"9/10 sites falham; Natura CTA 40px",WCAG 2.5.5/2.5.8,aplicar sempre
+D-003,2026-12-02,ux,"Banner de cookies com Rejeitar do mesmo peso que Aceitar e sem cobrir o CTA em 375",APROVADA,"só VTEX acerta; Fuerza cobre CTA",Guia ANPD de cookies (2022),aplicar sempre
+D-004,2026-12-02,visual,"H1 = título real do hero, com escala display 4-8x o body e redução 2.3x no mobile",EXPERIMENTAL,"Nubank 112/14, VTEX 60/14, Fuerza 54/20 (os 3 melhores em hierarquia)",EXP-001,pendente
+D-005,2026-12-02,visual,"Tracking negativo -0.01 a -0.03em em display >= 40px",EXPERIMENTAL,"Nubank, VTEX, Conta Azul",EXP-002,pendente
+D-006,2026-12-02,conversao,"Formulário de 1 campo no hero (início da conversão na dobra)",EXPERIMENTAL,Nubank,EXP-003,pendente
+D-007,2026-12-02,visual,"Header em pílula flutuante sobre mídia full-bleed, altura <= 72px",EXPERIMENTAL,"Osklen, Tátil, Nubank",EXP-004,pendente
+D-008,2026-12-02,visual,"Marca-texto de cor atrás da palavra-chave do título",EXPERIMENTAL,Fuerza,EXP-005,pendente
+D-009,2026-12-02,visual,"Um único max-width e paddings em degraus de 16px",EXPERIMENTAL,"VTEX (1280 x14; 64/80)",—,pendente
+D-010,2026-12-02,ux,"Popup de desconto/One Tap cobrindo a dobra na entrada",REJEITADA,Insider (dobra 100% coberta; nota 52),—,não usar
+D-011,2026-12-02,visual,"H1 usado como eyebrow, faixa de anúncio ou escondido para SEO",REJEITADA,"7/10 sites; correlaciona com hierarquia <= 13/20",—,não usar
+D-012,2026-12-02,ux,"Hero só com vídeo, sem título nem CTA",REJEITADA,"Tátil UX 5/15",—,só portfólio de agência
+D-013,2026-12-02,visual,"Entrelinha <= 1.0 em display",REJEITADA,"Osklen 22/20, Fuerza 36/36",—,usar 1.05-1.15
