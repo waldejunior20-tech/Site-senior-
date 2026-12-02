@@ -1,5 +1,5 @@
 const { chromium } = require('playwright');
-const OUT='/Users/waldejunior/atelier-ciclos/case-studies/2026-12-02-pesquisa-web-br/capturas/';
+const OUT=process.env.OUT||'referencias/capturas/';
 const sites=[['nubank','https://nubank.com.br'],['insider','https://www.insiderstore.com.br'],['osklen','https://www.osklen.com.br'],['natura','https://www.natura.com.br'],['rdstation','https://www.rdstation.com'],['contaazul','https://contaazul.com'],['vtex','https://vtex.com/pt-br'],['tatil','https://tatil.com.br'],['fuerza','https://fuerzastudio.com.br'],['farm','https://www.farmrio.com.br'],['cora','https://www.cora.com.br'],['stone','https://www.stone.com.br'],['gringo','https://www.gringo.com.vc']];
 const only=process.argv[2]?process.argv[2].split(','):null;
 const measure=()=>{
