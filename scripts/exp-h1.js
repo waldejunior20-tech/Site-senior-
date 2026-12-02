@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const [base,out]=process.argv.slice(2);
+for(const v of ['A-40px','B-original'])for(const w of [375,1440]){const h=w==375?812:900;const p=await b.newPage({viewport:{width:w,height:h}});
+await p.goto('file://'+base+'/index.html');
+if(v[0]=='A')await p.addStyleTag({content:'h1{font-size:40px!important;line-height:1.1!important;letter-spacing:-0.01em!important}'});
+await p.waitForTimeout(800);
+const r=await p.evaluate((h)=>{const H=document.querySelector('h1');const bb=H.getBoundingClientRect();
+const body=parseFloat(getComputedStyle([...document.querySelectorAll('p')].find(x=>x.offsetParent)).fontSize);
+const cta=[...document.querySelectorAll('a,button')].find(x=>/pedi|compr|reserv|conhe|card|visit|whats|agend/i.test(x.innerText)&&x.offsetParent);
+const cb=cta&&cta.getBoundingClientRect();
+return {h1px:parseFloat(getComputedStyle(H).fontSize),ratio:+(parseFloat(getComputedStyle(H).fontSize)/body).toFixed(1),h1Area:+((bb.width*bb.height)/(innerWidth*h)*100).toFixed(1),cta:cta&&cta.innerText.trim().slice(0,30),ctaBottom:cb&&Math.round(cb.bottom),ctaNaDobra:cb?cb.bottom<=h:null}},h);
+console.log(v,w,JSON.stringify(r));await p.screenshot({path:`${out}/${v}-${w}.png`});await p.close();}await b.close();})();
